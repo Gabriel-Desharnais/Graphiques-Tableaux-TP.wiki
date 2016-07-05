@@ -1,2 +1,3 @@
 #Voici le wiki de Graphiques-Tableaux-TP
-
+######Qu'est ce que **Graphiques-Tableaux-TP**?
+**Graphiques-Tableaux-TP** est un logiciel écrit en **python 3** qui a pour but de sauver du temps (beaucoup de temps) aux personnes étudiant dans un domaine scientifique. Ce logiciel permet de formater vos données ainsi que vos graphiques comme vous les voulez, et ce de manière plus automatique et intuitive que **Excel**. Il est aussi possible de s'en servir parallèlement avec des outils d'analyse statique.
