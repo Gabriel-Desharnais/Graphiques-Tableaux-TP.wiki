@@ -22,4 +22,4 @@ produira le tableau suivant:
 
 >None,None,None,None,None
 
-**Notez** que le tableau à 6 ligne, ceci est causé par la première ligne qui contient le nom des colonnes
+**Notez** que le tableau à 6 ligne, ceci est causé par la première ligne qui contient le nom des colonnes.
